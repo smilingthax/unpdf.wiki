@@ -3,7 +3,7 @@ The following notes might help to understand the source code:
 In comments '>var' is used to reference a variable name.
 
 Unless explicitly stated otherwise, assume the following:
-```
+```C++
 // caller is responsible for deleting the Object
 Object *function() 
 {
@@ -28,7 +28,7 @@ void function(const Object *obj)
 ```
 
 Indentation should be obvious from the source, but here a few examples:
-```
+```C++
 class Xy {
 public:
   void xy();
